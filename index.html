@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📋 Tooo List App</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Contenido -->
+     <!-- Header -->
+<header class="header">
+    <div class="container">
+        <h1 class="logo">
+            <i class="fas fa-tasks"></i>
+            ToDo List App
+        </h1>
+        <p class="subtitle">Organiza tus tareas de manera eficiente</p>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="main">
+    <div class="container">
+        <!-- Sección para agregar tareas -->
+        <section class="add-task-section">
+            <h2 class="section-title">Agregar Nueva Tarea</h2>
+            <form id="task-form" class="task-form">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="task-input" 
+                        class="task-input" 
+                        placeholder="Escribe tu tarea aquí..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-plus"></i>
+                        Agregar Tarea
+                    </button>
+                </div>
+                <p class="error-message" id="error-message"></p>
+            </form>
+        </section>
+
+        <!-- Sección de estadísticas -->
+        <section class="stats-section">
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Pendientes:</span>
+                    <span class="stat-value" id="pending-count">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Total:</span>
+                    <span class="stat-value" id="total-count">0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de filtros -->
+        <section class="filters-section">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-list"></i>
+                    Todas
+                </button>
+                <button class="filter-btn" data-filter="pending">
+                    <i class="fas fa-clock"></i>
+                    Pendientes
+                </button>
+                <button class="filter-btn" data-filter="completed">
+                    <i class="fas fa-check-circle"></i>
+                    Completadas
+                </button>
+            </div>
+        </section>
+
+        <!-- Sección de lista de tareas -->
+        <section class="tasks-section">
+            <h2 class="section-title">Mis Tareas</h2>
+            <div class="tasks-container">
+                <ul id="tasks-list" class="tasks-list">
+                    <!-- Las tareas se agregarán dinámicamente aquí -->
+                </ul>
+                
+                <!-- Mensaje cuando no hay tareas -->
+                <div id="empty-message" class="empty-message">
+                    <i class="fas fa-clipboard-list"></i>
+                    <p>No hay tareas registradas. ¡Agrega tu primera tarea!</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2024 ToDo List App - Desarrollado con HTML, CSS & JavaScript</p>
+        <p class="footer-info">
+            <i class="fas fa-code"></i>
+            Prueba Técnica - Nivel Intermedio
+        </p>
+    </div>
+</footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
